@@ -1,16 +1,43 @@
-# React + Vite
+# Khairon Construction Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu loyiha **Khairon Construction** kompaniyasi uchun yaratilgan responsive veb-sayt bo‘lib, React.js va React-Bootstrap asosida ishlaydi. Sayt 3 tilda ishlash imkoniyatiga ega: **O‘zbekcha (UZ), Ruscha (RU), Inglizcha (EN)**.
 
-Currently, two official plugins are available:
+## Demo
+> Demo havolasi (agar mavjud bo‘lsa)  
+> [https://your-demo-link.com](https://your-demo-link.com)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Texnologiyalar
+- React.js
+- React-Bootstrap
+- Framer Motion (animatsiyalar uchun)
+- React Icons (ikonalar)
+- React Toastify (form xabarlarini bildirish uchun)
+- CSS / SCSS
 
-## React Compiler
+## Xususiyatlari
+- **Responsive dizayn**: Desktop va mobil uchun moslashgan.
+- **Navbar**:
+  - 3 tilda ishlovchi menyu
+  - Desktop va Mobile versiyasi
+  - Scroll bilan active section ko‘rsatadi
+- **Services**:
+  - 6 xil xizmatlar bo‘limi
+  - React Icons bilan ishlovchi ikonalar
+  - Multilingual (UZ/RU/EN)
+- **About**:
+  - Tajriba va bajarilgan loyihalar sonini animatsion ko‘rsatish
+  - Yandex xarita integratsiyasi
+- **Contact**:
+  - Ishonchli form yuborish
+  - Xabar yuborilganda bildirishnoma (`toast`) ko‘rsatadi
+  - Aloqa ma’lumotlari (manzil, telefon, email, ish vaqti)
+- **Footer**:
+  - Tezkor havolalar
+  - Ijtimoiy tarmoqlar ikonasi
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Loyihani ishga tushirish
 
-## Expanding the ESLint configuration
+1. Loyihani klonlash:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/username/khairon-website.git
